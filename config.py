@@ -1,1 +1,1 @@
-token = "" # токен для бота
+token = "8425559364:AAE2XsTHX24a1vwnf6mEBlj1RLukNrsw8hc"
